@@ -13,7 +13,7 @@ To follow this tutorial, you will need:
 
 - Python >=3.12 
 - A Telegram account and a smartphone
-- An OpenAI account and an API key
+- An GroqAPI account and an API key
 
 
 Create virtualenvironment 
